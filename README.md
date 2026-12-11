@@ -45,12 +45,7 @@ The local API is available at `http://localhost:4001`.
   - [Create a review](#create-a-review)
   - [Update a review](#update-a-review)
   - [Delete a review](#delete-a-review)
-- [API Authentication](#api-authentication)
-- [Possible errors](#possible-errors)
-- [Technologies used](#technologies-used)
-- [Project structure](#project-structure)
-- [Local setup](#local-setup)
-- [Testing in Postman](#testing-in-postman)
+
 ## Endpoints
 
 ### Status
