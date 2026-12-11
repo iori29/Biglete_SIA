@@ -669,25 +669,4 @@ If uploading manually through GitHub, exclude these files yourself. Submit the r
 - Do not distribute `.env`, service account credentials, passwords or tokens. The uploaded archive includes a service account file; if it has been shared publicly, revoke and replace its key.
 - Documentation is based on static inspection of the supplied source code. Live Firebase connectivity and endpoint responses were not tested.
 
-
-## Examination requirements checklist
-
-Based on the supplied examination rubric. Check items only after completing and verifying them.
-
-### Part A – REST API implementation, authentication and Postman testing (70 points)
-
-- [ ] Express REST API integrated with Firebase Firestore using Firebase Admin SDK (15).
-- [ ] Bearer Token Authentication using Firebase Authentication; valid, invalid and missing token scenarios demonstrated (15).
-- [ ] GET and POST demonstrated in Postman (15).
-- [ ] PATCH, PUT and DELETE demonstrated, including database verification (15).
-- [ ] Complete Postman evidence showing methods, endpoints, authorization headers, status codes and results submitted (10).
-
-### Part B – GitHub documentation and project submission (30 points)
-
-- [ ] GitHub repository created and complete Express REST API source code uploaded (5).
-- [ ] README.md includes overview, technologies and project structure (5).
-- [ ] Installation, dependencies, environment configuration and setup documented (5).
-- [ ] All endpoints, HTTP methods, authentication and sample request/response formats documented (10).
-- [ ] Sensitive credentials excluded and actual GitHub repository link submitted (5).
-
 Repository link: replace this line with your actual GitHub repository URL before submission.
