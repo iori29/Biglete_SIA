@@ -51,10 +51,6 @@ The local API is available at `http://localhost:4001`.
 - [Project structure](#project-structure)
 - [Local setup](#local-setup)
 - [Testing in Postman](#testing-in-postman)
-- [GitHub submission](#github-submission)
-- [Implementation notes](#implementation-notes)
-- [Examination requirements checklist](#examination-requirements-checklist)
-
 ## Endpoints
 
 ### Status
