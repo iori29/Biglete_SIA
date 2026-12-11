@@ -647,26 +647,3 @@ Use the ID returned by POST in place of `:id`. Use a disposable record owned by 
 PUT and PATCH both merge fields in the supplied implementation. These are expected results, not completed tests.
 
 For each test capture a screenshot of the method, URL, authorization configuration (hide token), request body, status code and response. Capture Firestore before and after writes. Never include passwords or unredacted tokens in evidence.
-
-## GitHub submission
-
-Include the source code, package files, `.gitignore` and this README. Do not upload private credentials or installed dependencies. Ensure `.gitignore` includes:
-
-```gitignore
-node_modules/
-.env
-credentials/
-```
-
-If uploading manually through GitHub, exclude these files yourself. Submit the repository link to your instructor.
-
-## Implementation notes
-
-- The six Firestore collections are `movies`, `genres`, `directors`, `actors`, `movieActors`, and `reviews`.
-- IDs are generated using the first available numbered prefix (for example, `movie1`); example IDs above are illustrative, not verified existing records.
-- Movie updates do not repeat the creation validation. Related record existence and cascading deletion are not enforced by the controllers.
-- List endpoints do not implement pagination or filtering.
-- Do not distribute `.env`, service account credentials, passwords or tokens. The uploaded archive includes a service account file; if it has been shared publicly, revoke and replace its key.
-- Documentation is based on static inspection of the supplied source code. Live Firebase connectivity and endpoint responses were not tested.
-
-Repository link: replace this line with your actual GitHub repository URL before submission.
