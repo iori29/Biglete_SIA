@@ -643,7 +643,3 @@ Use the ID returned by POST in place of `:id`. Use a disposable record owned by 
 | Partial update | PATCH /api/movies/:id | `{"rating":9}` | 200 | GET and Firestore show rating |
 | Update | PUT /api/movies/:id | `{"title":"Inception","releaseYear":2010,"rating":8.8,"receivedOscar":false}` | 200 | GET and Firestore show changes |
 | Delete | DELETE /api/movies/:id | None | 200 | GET returns 404; document absent |
-
-PUT and PATCH both merge fields in the supplied implementation. These are expected results, not completed tests.
-
-For each test capture a screenshot of the method, URL, authorization configuration (hide token), request body, status code and response. Capture Firestore before and after writes. Never include passwords or unredacted tokens in evidence.
